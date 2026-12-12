@@ -1,0 +1,21 @@
+{
+  "ModId": "P5R.GiveUp",
+  "ModName": "Give Up",
+  "ModAuthor": "RyoTune",
+  "ModVersion": "1.0.0",
+  "ModDescription": "Description",
+  "ModDll": "P5R.GiveUp.dll",
+  "ModIcon": "Preview.png",
+  "ModR2RManagedDll32": "x86/P5R.GiveUp.dll",
+  "ModR2RManagedDll64": "x64/P5R.GiveUp.dll",
+  "ModNativeDll32": "",
+  "ModNativeDll64": "",
+  "IsLibrary": false,
+  "ReleaseMetadataFileName": "P5R.GiveUp.ReleaseMetadata.json",
+  "PluginData": {},
+  "IsUniversalMod": false,
+  "ModDependencies": [ "reloaded.sharedlib.hooks", "Reloaded.Memory.SigScan.ReloadedII" ],
+  "OptionalDependencies": [],
+  "SupportedAppId": [],
+  "ProjectUrl": ""
+}
