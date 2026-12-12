@@ -17,6 +17,7 @@ public class Mod : ModBase
 
     private Config _config;
     private readonly IModConfig _modConfig;
+    private readonly GiveUpService _giveUp;
 
     public Mod(ModContext context)
     {
@@ -31,6 +32,8 @@ public class Mod : ModBase
 #endif
         Project.Initialize(_modConfig, _modLoader, _log, true);
         Log.LogLevel = _config.LogLevel;
+        
+        _giveUp = new();
     }
 
     #region Standard Overrides
