@@ -27,6 +27,8 @@ public unsafe class GiveUpService
     
     public GiveUpService()
     {
+        *_giveUpRequested = false;
+        
         _BTL_CanSelectPartyEscape = new(BTL_CanSelectPartyEscapeImpl, "48 89 5C 24 ?? 48 89 74 24 ?? 48 89 7C 24 ?? 55 41 54 41 55 41 56 41 57 48 8B EC 48 83 EC 60 33 F6");
         _btl_AuthenticCommand_ExecuteCommand = new(btl_AuthenticCommand_ExecuteCommandImpl, "48 89 5C 24 ?? 48 89 74 24 ?? 48 89 7C 24 ?? 55 41 54 41 55 41 56 41 57 48 8B EC 48 81 EC 80 00 00 00 4C 8B 89");
         _datSkillClearEfficacy = new("40 53 48 83 EC 20 BA BC 02 00 00");
